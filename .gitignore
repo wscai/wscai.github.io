@@ -3,3 +3,6 @@ Thumbs.db
 *.swp
 .vscode/
 .idea/
+
+# Full-resolution source photo (only the downscaled profile.jpg is published)
+assets/img/profile.png
